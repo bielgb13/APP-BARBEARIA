@@ -50,5 +50,7 @@ Na pasta que contém o arquivo `manage.py`, execute:
 Os testes verificam as regras de horário, a disponibilidade dos serviços e o fluxo de agendamento do cliente.
 
 ## Autor
+## Vídeo de apresentação
 
+[Assistir à apresentação do APP-BARBEARIA](https://drive.google.com/file/d/1ak4nnkrvgBRQcvU7msiOMcCrrBnXvPep/view?usp=sharing)
 Gabriel Ferreira da Silva
